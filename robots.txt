@@ -1,0 +1,14 @@
+# robots.txt — 2512研究所 官方网站
+# 指引搜索引擎爬虫抓取本站内容
+
+User-agent: *
+Allow: /
+
+# 静态资源目录（无 SEO 价值，跳过以节省抓取配额）
+Disallow: /assets/
+
+# 搜索引擎缓存刷新周期（天）
+Crawl-delay: 1
+
+# 站点地图
+Sitemap: https://institute-2512.app.workbuddy.host/sitemap.xml
